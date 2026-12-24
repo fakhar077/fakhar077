@@ -6,6 +6,7 @@
 
 [![Downloader World](https://img.shields.io/badge/🌐_Downloader_World-downloader--world.com-2563eb?style=for-the-badge)](https://www.downloader-world.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-fakhar077-181717?style=for-the-badge&logo=github)](https://github.com/fakhar077)
+[![YouTube](https://img.shields.io/badge/YouTube-How_Far_Though-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@HowFarThough)
 
 </div>
 
@@ -26,6 +27,8 @@ deployment, SEO-ready static pages, and a stubbed-extractor test suite.
 - **WordPress** — designing and hosting client websites end to end
 - **Graphic design** — branding and visual design work
 - **Products** — building and shipping my own tools, like Downloader World
+- **Content creation** — [How Far Though](https://www.youtube.com/@HowFarThough),
+  original crazy scale / what-if YouTube Shorts built on real maths
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -41,6 +44,8 @@ deployment, SEO-ready static pages, and a stubbed-extractor test suite.
 
 - Rebuilding Downloader World v2 — secure backend, better UX, SEO, and
   AdSense readiness
+- Running [How Far Though](https://www.youtube.com/@HowFarThough) — daily
+  scale/what-if Shorts, learning retention and storytelling in public
 - Curating this profile: selected real-world projects, WordPress case
   studies, and design work coming here soon
 - Learning in public: shipping small, testing honestly, improving daily
